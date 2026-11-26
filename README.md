@@ -13,6 +13,8 @@ in the raw response.
 | App | Page | URL |
 | --- | --- | --- |
 | Cornerstone Bids | Account deletion | [`/cornerstone-bids/delete-account.html`](cornerstone-bids/delete-account.html) |
+| Original Evidence | Privacy policy | [`/original-evidence/privacy-policy.html`](original-evidence/privacy-policy.html) |
+| Original Evidence | Account deletion | [`/original-evidence/delete-account.html`](original-evidence/delete-account.html) |
 
 ## Adding an app
 
